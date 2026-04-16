@@ -1,0 +1,42 @@
+{
+    "name": "zyd-labs/laravel-lookup",
+    "description": "Reusable Laravel lookup/query endpoints for async select fields",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^12.0",
+        "illuminate/database": "^12.0",
+        "illuminate/http": "^12.0",
+        "illuminate/pagination": "^12.0",
+        "illuminate/support": "^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zyd\\Lookup\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zyd\\Lookup\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zyd\\Lookup\\Providers\\LookupServiceProvider"
+            ],
+            "aliases": {
+                "Lookup": "Zyd\\Lookup\\Facades\\Lookup"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
